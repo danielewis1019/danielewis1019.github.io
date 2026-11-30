@@ -41,7 +41,7 @@ window.CONTENT = {
                 "Qualifying the automated robots for solar cell bonding and welding.",
                 "Materials verification across the full array: composite substrates, Kapton dielectric film, adhesives, yokes/booms, fasteners, harness wiring, staking compounds.",
                 "Designed experiments on bonding process changes. Root-cause investigations on flight hardware.",
-                "Built a Python image-processing tool that measures bonded area between cell and substrate. It catches voids the previous method missed, cut turnaround from three weeks to one day, and now certifies production lots."
+                "Built a Python image-processing tool that measures bonded area between cell and substrate. It catches voids the lab's method counted as bonded, cut turnaround from three weeks to one night, and now certifies adhesive lots for flight."
               ],
               photos: []
             },
@@ -50,7 +50,7 @@ window.CONTENT = {
               sub: "NASA-selected R&D program to power the lunar south pole.",
               text: [
                 "At the south pole the sun sits on the horizon. The array deploys vertically up to 65 feet, then retracts autonomously so it can be relocated. Lockheed has tested it in simulated lunar gravity, on slopes, in extreme cold.",
-                "I support its materials and structures, plus deployment and retraction testing. The goal is power for Artemis, the first piece of infrastructure a lunar habitat needs."
+                "I am taking over its materials support and help run its deployment and retraction testing. The goal is power for Artemis, the first piece of infrastructure a lunar habitat needs."
               ],
               photos: []
             }
@@ -105,8 +105,9 @@ window.CONTENT = {
             {
               date: "Sep 2026", title: "Bimetal Finger Tests", shape: "strip",
               text: [
-                "I bonded zinc, aluminum, and steel into 14 bimetal strips, each 1 x 6 inches with layer thickness as the only variable. Each one was heated toward 120\u00b0C, with deflection read off a ruler and surface temperature off an infrared thermometer every 20 seconds.",
-                "In all three metal pairs, the 0.1 and 0.2 mm steel layers bent the most. The best strip, 0.5 mm zinc on 0.1 mm steel, bowed 10.7 mm for a 120\u00b0C rise. Heated the same way, the nitinol springs grew about 31 mm, so the petals run on nitinol.",
+                "I bonded zinc, 5052 aluminum, and 1095 spring steel sheet with epoxy into 14 bimetal strips, each 1 x 6 inches with layer thickness as the only variable. Each one was heated toward 120\u00b0C, with deflection read off a ruler and surface temperature off an infrared thermometer every 20 seconds.",
+                "In every steel pair, the 0.1 and 0.2 mm steel layers bent the most. The best strip, 0.5 mm zinc on 0.1 mm steel, bowed 10.7 mm for a 120\u00b0C rise. Heated the same way, the nitinol springs grew about 31 mm, so I pivoted to nitinol for the petals.",
+                "I compared every strip against Timoshenko\u2019s classical bimetal solution, with no fitted parameters. Thirteen of the 14 landed within a factor of two. The misses were systematic: the thinner the steel, the higher a strip measured against its prediction. Timoshenko assumes a perfect bond and mine were epoxied, so I suspect the bond line.",
                 "Zinc also disqualifies itself for flight: it sublimates in vacuum, the vapor redeposits as a conductive film that can short electronics, and it grows whiskers. NASA\u2019s parts program prohibits zinc plating on space electronics for exactly these reasons, the same kind of material screening I do every day at Lockheed."
               ],
               photos: [ { src: "img/log/bimetal-samples.jpg", alt: "Fourteen bonded bimetal samples labeled by metal pair and thickness", caption: "The 14 bonded samples, labeled by metal pair and layer thickness", w: 1600, h: 844 }, { src: "img/log/bimetal-bow.png", alt: "Bow versus surface temperature for each bimetal strip, grouped by metal pair", caption: "Bow against measured surface temperature, one line per strip. The zinc on aluminum strip is not shown", w: 1600, h: 2040 } ]
@@ -125,15 +126,16 @@ window.CONTENT = {
               date: "Nov 2026", title: "Full-Size Prototype", shape: "lotus",
               text: [
                 "Eight petals, one nitinol spring each. Four inner petals form the walls of the closed bud. Four outer petals close over the seams and meet as the roof. Each petal is counterweighted to balance on its hinge, the way flight hardware is offloaded for ground tests, so the springs only have to overcome friction.",
-                "Assembled on a reprinted base plate, bolted down with fasteners. Next it goes through heat and cold cycles to confirm it opens hot and seals cold on its own."
+                "Finished on a reprinted base plate, bolted down with fasteners. Next it goes through heat and cold cycles to confirm it opens hot and seals cold on its own."
               ],
-              photos: [ { src: "img/log/full-size-closed-open.jpg", alt: "Full-size Nyx prototype on its reprinted base plate, closed and open", caption: "Full-size prototype on the reprinted base plate, closed and open", w: 1980, h: 720 }, { src: "img/log/full-size-inside.jpg", alt: "Full-size prototype with half its petals removed, showing the hinges and springs inside", caption: "Half the petals off to show the hinges and drive inside", w: 1600, h: 1200 } ]
+              photos: [ { src: "img/log/full-size-finished.jpg", alt: "Finished full-size Nyx prototype, closed", caption: "The finished full-size prototype, closed", w: 1600, h: 1200 }, { src: "img/log/full-size-closed-open.jpg", alt: "Full-size Nyx prototype on its reprinted base plate, closed and open", caption: "Full-size prototype on the reprinted base plate, closed and open", w: 1980, h: 720 }, { src: "img/log/full-size-inside.jpg", alt: "Full-size prototype with half its petals removed, showing the hinges and springs inside", caption: "Half the petals off to show the hinges and drive inside", w: 1600, h: 1200 } ]
             },
             {
-              date: "Next", title: "Next Prototype: A Sealed Fold", shape: "lotus",
+              date: "Next", title: "Next Prototype: The Lantern", shape: "lotus",
               text: [
-                "This prototype proves the motion. Its bottom is open and the hinges and drive are exposed, so it protects nothing. The next one closes into a sealed fold of flat carbon fiber panels around a payload that makes heat. I will measure how much heat it holds in through a simulated lunar night and how much it sheds open.",
-                "The harder problem is the actuation. On the lunar surface one day and night is a single thermal cycle, about every 29.5 days, roughly 12 a year, from about 120 C down past -170 C. Nitinol springs lose a large share of their stroke over their first cycles, and standard nitinol is not made for that full range. So I am rethinking how the petals are driven, so they keep their full stroke through years of full-range cycling."
+                "The full-size prototype proves the motion. Its bottom is open and its drive is exposed, so it protects nothing. The next one, the Lantern, closes six flat carbon fiber petals into a sealed hexagonal pyramid over an insulated box holding a payload that makes heat. Open, the high-emissivity inner faces radiate that heat to space. Closed, the mitered edges seal like puzzle pieces and the low-emissivity outer skin holds the heat in. I will measure how much it holds through a simulated lunar night and how much it sheds open.",
+                "One actuator drives every petal through a single gear train, so all six move together. The two-way effect in my current springs fades with cycling, so the Lantern moves to one-way nitinol, which only moves when heated and needs something to reset it. I am weighing two ways to do that: a steel bias spring that pulls the petals shut whenever the nitinol cools, or an antagonistic pair, two one-way nitinol springs where each one resets the other. If each petal snaps between open and closed, the actuator only has to trigger the switch, not hold the petal against its own stiffness.",
+                "On the lunar surface one day and night is a single thermal cycle, about every 29.5 days, from about 120\u00b0C down past \u2212170\u00b0C. Standard nitinol is not made for that full range, so the springs sit in a swappable twist-lock cartridge. Lost stroke means a new cartridge, not a teardown."
               ],
               photos: []
             }
@@ -195,14 +197,18 @@ window.CONTENT = {
         // add photos as { src: "img/photos/name.jpg", alt: "what it shows", caption: "optional line under the photo" }
         // order here is the order on the page
         photos: [
-          { src: "img/photos/storm-clouds.jpg", alt: "Agapanthus", w: 1800, h: 1200 },                          // file holds the agapanthus shot
-          { src: "img/photos/peacock.jpg", alt: "Peacock", w: 1800, h: 1200 },
-          { src: "img/photos/daisy.jpg", alt: "White and violet daisy", w: 1800, h: 1200 },
+          { src: "img/photos/storm-clouds.jpg", alt: "Storm clouds at dusk, Ixtapa-Zihuatanejo, Mexico", w: 1800, h: 1200 },
+          { src: "img/photos/lightning.jpg", alt: "Lightning, Ixtapa-Zihuatanejo, Mexico", w: 1800, h: 1200 },
+          { src: "img/photos/peacock.jpg", alt: "Peacock, Rhodes, Greece", w: 1800, h: 1200 },
+          { src: "img/photos/daisy.jpg", alt: "Front yard daisies", w: 1800, h: 1200 },
+          { src: "img/photos/eclipse-sliver.jpg", alt: "Moments before totality, Waco, Texas, 2024", w: 1800, h: 1201 },
+          { src: "img/photos/eclipse-totality.jpg", alt: "Total solar eclipse, Waco, Texas, 2024", w: 1800, h: 1201 },
           { src: "img/photos/ball-python.jpg", alt: "Ball python", w: 1800, h: 1200 },
-          { src: "img/photos/agapanthus.jpg", alt: "Storm clouds over the coast at dusk", w: 1800, h: 1200 },   // file holds the storm shot
-          { src: "img/photos/croton.jpg", alt: "Croton leaves", w: 1800, h: 1200 },
+          { src: "img/photos/agapanthus.jpg", alt: "Agapanthus", w: 1800, h: 1200 },
+          { src: "img/photos/tomatoes.jpg", alt: "Backyard tomatoes", w: 1800, h: 1200 },
+          { src: "img/photos/croton.jpg", alt: "Croton", w: 1800, h: 1200 },
           { src: "img/photos/begonia.jpg", alt: "Begonia", w: 1800, h: 1200 },
-          { src: "img/photos/grass-sunset.jpg", alt: "Grass against the sunset", w: 1800, h: 1200 },
+          { src: "img/photos/palm-sunset.jpg", alt: "Sunset through palm leaves", w: 1800, h: 1200 },
           { src: "img/photos/dome.jpg", alt: "Painted dome", w: 1800, h: 1231 }
         ],
         // shown only while photos is empty, so the page has a shape before the pictures arrive

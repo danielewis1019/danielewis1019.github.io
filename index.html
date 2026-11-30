@@ -813,7 +813,8 @@ let userT=false, demoId=0; const demoRan={};
 function demo(path,ms){ const id=++demoId, t0=performance.now(), n=path.length-1;
   (function step(){ if(id!==demoId) return; const u=Math.min(1,(performance.now()-t0)/ms), f=u*n, k=Math.min(n-1,Math.floor(f)), q=f-k, e=q*q*(3-2*q);
     temp.value=Math.round(path[k]+(path[k+1]-path[k])*e); setT(); if(u<1) requestAnimationFrame(step); })(); }
-function built(name){ if(!temp||REDUCED||userT||!BAND[name]||!document.body.classList.contains('therm-on')) return; const g=name==='mini'?'lotus':name, v=+temp.value; if(demoRan[g]) return; demoRan[g]=1;
+// no auto demo on load: the page holds still and the shapes and sun move only when the reader drags the slider
+function built(name){ return; if(!temp||REDUCED||userT||!BAND[name]||!document.body.classList.contains('therm-on')) return; const g=name==='mini'?'lotus':name, v=+temp.value; if(demoRan[g]) return; demoRan[g]=1;
   if(g==='lotus'){ if(v<30) demo([v,75],3600); } else if(g==='spring') demo(v<25?[v,75]:[v,22,75],3200); else if(g==='strip') demo(v<=22?[v,120,75]:[v,21,120,75],4400); }
 if(temp){ temp.addEventListener('input',()=>{ userT=true; demoId++; setT(); }); temp.addEventListener('pointerdown',()=>{ userT=true; demoId++; }); setT(); LOTUS.open=LOTUS.openT; }
 
